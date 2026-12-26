@@ -448,8 +448,57 @@ Ces pistes feront l'objet d'une évaluation en fonction des besoins métiers, de
 À ce stade, elles constituent des axes d'exploration et n'ont pas fait l'objet de nouvelles expérimentations.
 
 ## 8. Exploitation des résultats et justification des choix
+### 8.1. Positionnement professionnel
+
+Les résultats de la veille métier confortent mon intérêt pour les fonctions de Data Analyst et de Business Analyst orienté Data.
+
+Je souhaite notamment exercer des missions à l'interface entre les équipes métiers et les équipes techniques : comprendre les besoins, animer des ateliers, formaliser les attentes, faciliter leur traduction en solutions techniques et accompagner les utilisateurs.
+
+Mon parcours de 19 ans dans le secteur bancaire, associé à mes compétences en management, en gestion de projet et en analyse de données, constitue un atout pour ce positionnement professionnel.
+
+### 8.2. Exploitation des résultats dans le portfolio
+
+Les compétences identifiées lors de la veille orientent la construction de mon portfolio.
+
+| Compétences recherchées | Éléments à valoriser dans le portfolio |
+|---|---|
+| Traitement et qualité des données | Nettoyage, préparation, contrôles et automatisation |
+| Analyse de données | SQL, Python, statistiques et méthodes d'analyse |
+| Visualisation et aide à la décision | Tableaux de bord, KPI et recommandations métiers |
+| Analyse des besoins | Cadrage, cahier des charges et spécifications fonctionnelles |
+| Gestion de projet | Planification, suivi des activités et gestion des risques |
+| Communication et accompagnement | Restitution des résultats, vulgarisation et formation des utilisateurs |
+| Intelligence artificielle | Utilisation raisonnée de l'IA et validation des résultats |
+
+Chaque compétence sera associée à des preuves concrètes issues des projets présentés dans mon portfolio.
+
+### 8.3. Justification des choix technologiques
+
+Les solutions retenues dans le cadre du projet BottleNeck répondent à des besoins métiers identifiés et s'appuient sur une démarche comparative et expérimentale.
+
+Les choix privilégient la pertinence métier, la fiabilité, la reproductibilité, la facilité d'utilisation, la maîtrise des coûts et un usage responsable des ressources numériques.
 
 ## 9. Actualisation et amélioration continue
+
+### 9.1. Actualisation du système de veille
+
+Le système de veille s'inscrit dans une démarche continue :
+
+- Quotidiennement : consultation des alertes et des informations pertinentes.
+- Hebdomadairement : sélection, analyse et classement des informations utiles.
+- Mensuellement : synthèse des résultats, identification des évolutions et actualisation des axes de veille.
+
+### 9.2. Amélioration continue
+
+Les résultats de la veille permettront progressivement :
+
+- D'actualiser mes compétences techniques et métiers.
+- D'expérimenter de nouveaux outils et méthodes d'analyse.
+- D'enrichir mon portfolio avec de nouvelles réalisations.
+- D'ajuster mon positionnement professionnel aux évolutions du marché.
+- D'intégrer les évolutions réglementaires, les enjeux de cybersécurité, d'accessibilité et de sobriété numérique.
+
+Le système de veille sera régulièrement réévalué afin de maintenir la pertinence des sources, des outils et des informations collectées.
 
 ## Annexes et preuves
 
