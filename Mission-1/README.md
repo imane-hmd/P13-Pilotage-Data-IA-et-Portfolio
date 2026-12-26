@@ -277,7 +277,7 @@ et les gains de temps en conditions réelles restent
 
 | Livrables | Description | Accès |
 |---|---|---|
-| Application Streamlit | Interface interactive de pilotage des stocks et d'analyse des ventes | |
+| Application Streamlit | Interface interactive de pilotage des stocks et d'analyse des ventes | [Accéder à l'application](https://bottleneck-pilotage-stocks-imane.streamlit.app) |
 | Code source Streamlit | Script Python de l'application | [Consulter le code Python](./Application-Streamlit/app_bottleneck.py) |
 | Fichier Excel | Restitution des résultats et tableaux d'analyse | [Télécharger le fichier Excel](./Application-Streamlit/BottleNeck_Streamlit.xlsx) |
 | Support de formation PowerPoint | Accompagnement des utilisateurs non techniques | [Consulter le support (PDF)](./Formation/Hamidouche_Imane_support_formation_P13_actualise.pptx.pdf) |
