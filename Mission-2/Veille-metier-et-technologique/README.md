@@ -332,6 +332,49 @@ Ces tendances confortent la pertinence des axes de veille technologique retenus 
 
 **Éléments justificatifs :** [Annexe B.2 – Tendances du marché de l'emploi cadre – APEC](#b2-tendances-du-marché-de-lemploi-cadre--apec)
 
+Afin d'identifier les compétences recherchées par les recruteurs, une analyse comparative de six offres d'emploi a été réalisée.
+
+**Sources :** [Welcome to the Jungle](https://www.welcometothejungle.com/fr) et [France Travail](https://www.francetravail.fr/).
+
+**Date de consultation :** 26 décembre 2026.
+
+**Critères de sélection :**
+- Métiers : Data Analyst, Business Analyst et Data Business Analyst.
+- Type de contrat : CDI.
+- Secteurs d'activité variés.
+- Différents niveaux d'expérience professionnelle.
+
+#### Méthode de recherche
+
+L'utilisation des mots-clés et des filtres proposés par les plateformes de recrutement (intitulé du poste, localisation, type de contrat, expérience) permet de cibler les offres pertinentes, de réduire le volume d'informations à traiter et d'optimiser le temps consacré à la veille métier.
+
+À titre d'exemple, la recherche effectuée sur France Travail a permis d'obtenir trois offres correspondant aux critères renseignés.
+
+#### Tableau comparatif des offres d'emploi
+
+| Entreprise | Poste | Contrat | Compétences techniques | Compétences métiers | Compétences comportementales |
+|---|---|---|---|---|---|
+| Carrefour | Data Analyst | CDI | SQL, Python, Excel, BigQuery, GCP, Looker Studio | Recueil des besoins, gestion des stocks, KPI, automatisation, veille technologique | Curiosité, pédagogie, esprit d'analyse et de synthèse |
+| Viamedis | Data Analyst | CDI | Power BI, SQL, Microsoft Fabric, Microsoft Dynamics | Qualité des données, reporting, définition des indicateurs, formation et accompagnement au changement | Réactivité, orientation client |
+| NEXTON | Business Analyst Microsoft Dynamics 365 | CDI | SQL, Azure DevOps, Microsoft Dynamics 365 | Analyse fonctionnelle orientée CRM | Communication |
+| Meritis | Business Analyst Data | CDI | SQL, modélisation des données, tests fonctionnels | Analyse des besoins, spécifications fonctionnelles, planification, recette, suivi des anomalies | Communication avec les équipes techniques |
+| Allphins | Data Business Analyst | CDI | Excel, SQL, Tableau, Google Analytics, Data Mining | Gestion des risques, amélioration des processus, analyse et conseil client | Autonomie, rigueur, curiosité, collaboration, communication |
+| Sopra Steria | Business Analyst Data – Services financiers | CDI | Analyse des données, contrôle qualité, indicateurs, recette fonctionnelle | Animation d'ateliers, recueil et cadrage des besoins, spécifications fonctionnelles, règles de gestion, user stories, suivi des anomalies, documentation et accompagnement des utilisateurs | Communication, pédagogie, collaboration entre équipes métiers et techniques |
+
+#### Analyse des résultats
+
+L'analyse des six offres met en évidence trois catégories de compétences complémentaires :
+
+- **Compétences techniques :** SQL, présent dans les six offres, outils de visualisation, traitement et qualité des données, automatisation et maîtrise des environnements technologiques.
+- **Compétences métiers :** compréhension des besoins, définition des indicateurs, aide à la décision, amélioration des processus et accompagnement des utilisateurs.
+- **Compétences comportementales :** communication, rigueur, autonomie, curiosité, collaboration et capacité de synthèse.
+
+Ces résultats soulignent l'intérêt d'un profil associant expertise métier, compétences analytiques et maîtrise des outils data.
+
+#### Limites de l'analyse
+
+Cette analyse repose sur un échantillon de cinq offres et ne prétend pas être représentative de l'ensemble du marché du travail. Les annonces étant temporaires, leur contenu est susceptible de ne plus être accessible ultérieurement.
+
 
 ## 7. Résultats de la veille technologique et nouvelles méthodes d'analyse
 
