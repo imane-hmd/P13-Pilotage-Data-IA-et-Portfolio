@@ -19,9 +19,7 @@
 7. [Résultats de la veille technologique et nouvelles méthodes d'analyse](#7-résultats-de-la-veille-technologique-et-nouvelles-méthodes-danalyse)
 8. [Exploitation des résultats et justification des choix](#8-exploitation-des-résultats-et-justification-des-choix)
 9. [Actualisation et amélioration continue](#9-actualisation-et-amélioration-continue)
-
-[Annexes et preuves](#annexes-et-preuves)
-
+10. [Annexes et preuves](#annexes-et-preuves)
 ---
 
 ## 1. Contexte et objectifs de la veille
