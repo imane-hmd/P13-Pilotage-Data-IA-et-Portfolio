@@ -417,7 +417,7 @@ Les solutions identifiées lors de la veille technologique ont fait l'objet d'ex
 | Pandera | Solution alternative étudiée | Identification d'une approche structurée de validation des données |
 | ChatGPT | Retenu comme assistant | Assistance à la programmation, à l'analyse et à l'identification de pistes d'amélioration, avec vérification humaine |
 | Streamlit | Retenu | Création d'une application interactive facilitant l'exploitation des résultats par les utilisateurs non techniques |
-| Analyse ABC | Retenue | Priorisation des références pour faciliter la gestion des stocks |
+| Analyse ABC | Étudiée, non retenue | Méthode complémentaire jugée moins prioritaire au regard des besoins métier et des délais du projet |
 | Couverture de stock | Méthode améliorée | Adaptation du calcul à la période réelle des ventes et prise en compte des cas particuliers |
 
 #### Évaluation des impacts
