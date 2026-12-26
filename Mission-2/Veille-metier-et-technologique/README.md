@@ -260,6 +260,38 @@ Ces critères constituent une grille d'analyse permettant de comparer les inform
 
 ## 6. Résultats de la veille métier
 
+### 6.1. Analyse du marché du travail et évolution des métiers
+
+#### Tendances de recrutement – Business - Data Analyst
+
+**Source :** [OPIIEC – Fiche métier Business - Data Analyst](https://www.opiiec.fr/metiers/82970-business-data-analyst)
+
+**Date de consultation :** 26 décembre 2026.
+
+| Indicateur | Résultat |
+|---|---|
+| Nombre d'offres d'emploi sur un an | 5 589 |
+| Évolution annuelle | -2,10 % |
+| Répartition géographique | Concentration importante des offres en Île-de-France |
+| Source des données | Textkernel |
+| Fréquence d'actualisation | Semestrielle |
+
+**Analyse des résultats**
+
+Malgré un recul annuel de 2,10 %, le volume d'offres recensées témoigne de besoins en recrutement pour le métier de Business - Data Analyst.
+
+La concentration des offres en Île-de-France constitue également un élément pertinent dans l'analyse de mes opportunités professionnelles.
+
+**Limites et regard critique**
+
+- Le périmètre de l'étude ne couvre pas l'intégralité du marché du travail.
+- Le nombre d'offres d'emploi ne correspond pas nécessairement au nombre de recrutements effectivement réalisés.
+- Une incohérence entre les dates affichées (30 juin 2026 et 15 janvier 2026) nécessite de rester prudente dans l'interprétation des données.
+- Ces résultats doivent être complétés par l'analyse d'autres sources et des offres d'emploi.
+
+**Éléments justificatifs :** [Annexe B.1 – Tendances de recrutement OPIIEC](#b1-tendances-de-recrutement--opiiec)
+
+
 ## 7. Résultats de la veille technologique et nouvelles méthodes d'analyse
 
 ## 8. Exploitation des résultats et justification des choix
