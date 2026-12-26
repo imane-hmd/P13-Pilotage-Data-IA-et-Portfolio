@@ -292,6 +292,47 @@ La concentration des offres en Île-de-France constitue également un élément 
 **Éléments justificatifs :** [Annexe B.1 – Tendances de recrutement OPIIEC](#b1-tendances-de-recrutement--opiiec)
 
 
+#### Tendances générales du marché de l'emploi cadre – APEC
+
+**Source :** [APEC – Quels sont les cadres qui seront les plus recrutés en 2026 ?](https://www.apec.fr/tendances-emploi-cadre/recrutement-et-pratiques-rh/quels-sont-les-cadres-qui-seront-les-plus-recrutes-en-2026-.html)
+
+**Date de publication :** 17 juillet 2026.
+
+**Étude de référence :** Prévisions de recrutements de cadres pour 2026, avril 2026.
+
+**Date de consultation :** 26 décembre 2026.
+
+| Indicateur | Prévisions 2026 |
+|---|---:|
+| Nombre total de recrutements de cadres | 305 800 |
+| Évolution par rapport à 2025 | +4 % |
+| Recrutements dans l'informatique | 61 160 |
+| Évolution des recrutements dans l'informatique | +4 % |
+| Recrutements en études, recherche et développement | 52 000 |
+| Recrutements en commercial et marketing | 51 990 |
+
+**Analyse des résultats**
+
+L'informatique constitue la première fonction en matière de prévisions de recrutement de cadres pour 2026.
+
+Selon l'APEC, trois facteurs contribuent à soutenir les besoins en compétences informatiques :
+
+- La transformation numérique des entreprises.
+- Le renforcement de la cybersécurité.
+- Le développement de l'intelligence artificielle.
+
+Ces tendances confortent la pertinence des axes de veille technologique retenus dans ma démarche.
+
+**Limites et regard critique**
+
+- Les données concernent les recrutements de cadres en CDI et CDD d'un an et plus.
+- Il s'agit de prévisions et non de recrutements effectivement réalisés.
+- La fonction informatique couvre un périmètre plus large que les seuls métiers de la data.
+- Les données de l'APEC et de l'OPIIEC ne sont pas directement comparables en raison de leurs différences de périmètre et de méthodologie.
+
+**Éléments justificatifs :** [Annexe B.2 – Tendances du marché de l'emploi cadre – APEC](#b2-tendances-du-marché-de-lemploi-cadre--apec)
+
+
 ## 7. Résultats de la veille technologique et nouvelles méthodes d'analyse
 
 ## 8. Exploitation des résultats et justification des choix
