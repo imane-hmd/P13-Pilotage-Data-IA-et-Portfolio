@@ -150,8 +150,6 @@ avant leur intégration dans le projet.
   adapté à la période réelle des ventes.
 - Prise en compte des cas particuliers dans le calcul
   et l'interprétation des indicateurs.
-- Intégration de la méthode ABC pour faciliter
-  la priorisation des actions.
 - Identification des surstocks, des risques de rupture,
   des produits à faibles ventes et des produits sans vente.
 
