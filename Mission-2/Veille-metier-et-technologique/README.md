@@ -1,0 +1,241 @@
+
+
+# Veille métier et technologique
+
+**Projet 13 – Mission 2 | Portfolio professionnel**
+
+*Démarche, analyse et résultats du système de veille*
+
+---
+
+## Sommaire
+
+1. [Contexte et objectifs de la veille](#1-contexte-et-objectifs-de-la-veille)
+2. [Identification des besoins et définition des axes de veille](#2-identification-des-besoins-et-définition-des-axes-de-veille)
+3. [Sources d'information et critères de fiabilité](#3-sources-dinformation-et-critères-de-fiabilité)
+4. [Organisation, outils et automatisation du système de veille](#4-organisation-outils-et-automatisation-du-système-de-veille)
+5. [Critères de sélection et d'évaluation](#5-critères-de-sélection-et-dévaluation)
+6. [Résultats de la veille métier](#6-résultats-de-la-veille-métier)
+7. [Résultats de la veille technologique et nouvelles méthodes d'analyse](#7-résultats-de-la-veille-technologique-et-nouvelles-méthodes-danalyse)
+8. [Exploitation des résultats et justification des choix](#8-exploitation-des-résultats-et-justification-des-choix)
+9. [Actualisation et amélioration continue](#9-actualisation-et-amélioration-continue)
+
+[Annexes et preuves](#annexes-et-preuves)
+
+---
+
+## 1. Contexte et objectifs de la veille
+
+### 1.1. Contexte de la veille
+
+Forte de 19 ans d'expérience dans le secteur bancaire et titulaire du diplôme ITB en management bancaire (niveau Bac+5), obtenu en juin 2026, j'ai souhaité enrichir mon parcours professionnel en développant de nouvelles compétences dans le domaine de l'analyse de données.
+
+La donnée occupe aujourd'hui une place stratégique au sein des organisations. Son exploitation, sa valorisation, sa qualité et sa protection constituent des enjeux majeurs pour les entreprises.
+
+Dans un contexte marqué par l'évolution rapide des métiers de la data, des technologies et de l'intelligence artificielle, la veille métier et technologique me permet de mieux comprendre les transformations du marché du travail, d'actualiser mes connaissances et d'adapter mon positionnement professionnel.
+
+Cette démarche s'inscrit dans une logique d'amélioration continue et de valorisation de mes compétences en banque, en management et en analyse de données.
+
+
+### 1.2. Objectifs de la veille
+
+**Marché du travail et évolution des métiers**
+
+- Analyser le marché du travail et les attentes des recruteurs.
+- Identifier les compétences techniques, métiers et comportementales recherchées.
+- Suivre les évolutions des métiers de la data et analyser les tendances émergentes.
+
+**Évolutions technologiques et développement des compétences**
+
+- Identifier, comparer et évaluer les nouveaux outils, technologies et méthodes d'analyse.
+- Identifier les besoins d'actualisation de mes compétences.
+
+**Positionnement professionnel et valorisation du parcours**
+
+- Identifier ma valeur ajoutée et mes facteurs de différenciation sur le marché du travail.
+- Affiner mon positionnement professionnel.
+- Valoriser mes compétences et mon expérience à travers mon portfolio.
+
+**Responsabilité et bonnes pratiques professionnelles**
+
+- Prendre en compte les enjeux de sécurité, d'éthique, d'accessibilité et de développement durable dans l'évaluation des outils et des pratiques professionnelles.
+
+## 2. Identification des besoins et définition des axes de veille
+
+### 2.1. Veille métier
+
+**Besoin identifié :** comprendre les attentes du marché du travail afin d'adapter mon positionnement professionnel et de valoriser mon parcours.
+
+**Axes de recherche :**
+
+- Évolution des métiers de Data Analyst et de Business Analyst orienté data.
+- Compétences techniques, métiers et comportementales recherchées par les recruteurs.
+- Évolution des métiers de la data dans le secteur bancaire.
+- Attentes des recruteurs en matière de portfolio professionnel.
+- Opportunités professionnelles associant expertise bancaire, management et analyse de données.
+
+### 2.2. Veille technologique
+
+**Besoin identifié :** identifier les évolutions technologiques et méthodologiques permettant d'améliorer mes pratiques professionnelles.
+
+**Axes de recherche :**
+
+- Évolution des outils de préparation, de traitement et d'analyse des données.
+- Nouvelles méthodes d'analyse de données.
+- Évolution des outils de visualisation et d'aide à la décision.
+- Intelligence artificielle appliquée aux métiers de la data.
+- Automatisation, qualité et fiabilisation des données.
+
+### 2.3. Enjeux transversaux
+
+Les deux axes de veille intègrent également les enjeux suivants :
+
+- Sécurité et confidentialité des données.
+- Gouvernance des données et conformité réglementaire.
+- Éthique et utilisation responsable de l'intelligence artificielle.
+- Accessibilité des outils et des restitutions.
+- Sobriété numérique et développement durable.
+
+
+## 3. Sources d'information et critères de fiabilité
+
+
+### 3.1. Sources de veille métier
+
+| Source | Justification du choix |
+|---|---|
+| [APEC](https://www.apec.fr/) | Fiches métiers, compétences recherchées et études du marché de l'emploi cadre. |
+| [France Travail](https://www.francetravail.fr/) | Offres d'emploi, besoins des entreprises et tendances du recrutement. |
+| [LinkedIn](https://www.linkedin.com/) | Offres d'emploi, publications de professionnels et actualités métiers. |
+| [Welcome to the Jungle](https://www.welcometothejungle.com/fr/) | Offres d'emploi, attentes des recruteurs et culture d'entreprise. |
+| [OPIIEC](https://www.opiiec.fr/) | Cartographie des métiers du numérique, référentiels de compétences, études sectorielles et tendances de recrutement. |
+| [Numeum](https://numeum.fr/) | Études et tendances du secteur numérique et des entreprises de services numériques (ESN). |
+| [Observatoire des métiers de la banque](https://www.observatoire-metiers-banque.fr/) | Évolution des métiers et des compétences dans le secteur bancaire. |
+| [OpenClassrooms – Parcours Data Analyst](https://openclassrooms.edu/fr/paths/1040) | Référentiel de compétences, compétences évaluées par projet et identification des acquis de la formation afin de les rapprocher des attentes du marché du travail. |
+
+
+### 3.2. Sources de veille technologique
+
+| Source | Justification du choix |
+|---|---|
+| [GitHub](https://github.com/) | Découverte de solutions techniques, projets open source et retours d'expérience. |
+| [Microsoft Learn](https://learn.microsoft.com/fr-fr/) | Documentation officielle et évolutions des outils Microsoft, notamment Power BI. |
+| [Pandas](https://pandas.pydata.org/) | Documentation officielle et évolution des méthodes de traitement et d'analyse des données. |
+| [Kaggle](https://www.kaggle.com/) | Cas pratiques, nouvelles méthodes d'analyse et retours d'expérience. |
+| [Le Monde Informatique](https://www.lemondeinformatique.fr/) | Actualités et innovations dans les domaines de la data, de l'intelligence artificielle et des technologies numériques. |
+
+### 3.3. Sources réglementaires et responsables
+
+| Source | Justification du choix |
+|---|---|
+| [CNIL](https://www.cnil.fr/) | Protection des données personnelles, RGPD et utilisation responsable de l'intelligence artificielle. |
+| [ANSSI](https://cyber.gouv.fr/) | Cybersécurité et protection des systèmes d'information. |
+| [ACPR](https://acpr.banque-france.fr/fr) | Actualités et évolutions réglementaires bancaires, conformité, fintech et recueil des sanctions. |
+| [AMF](https://www.amf-france.org/fr) | Réglementation des marchés financiers, innovations financières, conformité et sanctions. |
+| [ADEME](https://www.ademe.fr/) | Sobriété numérique et impact environnemental des technologies. |
+| [W3C – WAI](https://www.w3.org/WAI/) | Normes et recommandations en matière d'accessibilité numérique. |
+
+### 3.4. Sources complémentaires de veille quotidienne
+
+En complément de la veille approfondie, je m'informe régulièrement à travers des médias spécialisés, des émissions, des podcasts et des replays.
+
+| Source | Justification du choix |
+|---|---|
+| [BFM Business – Culture IA](https://www.bfmtv.com/economie/replay-emissions/culture-geek/) | Suivi régulier des actualités, des innovations technologiques et des usages de l'intelligence artificielle. |
+
+Cette veille quotidienne permet de maintenir un niveau d'information général et d'identifier des sujets susceptibles de faire l'objet d'une recherche approfondie.
+
+### 3.5. Critères de fiabilité des sources
+
+| Critère | Éléments de vérification |
+|---|---|
+| Autorité | Identification, expertise et légitimité de l'auteur ou de l'organisme. |
+| Actualité | Date de publication et de mise à jour des informations. |
+| Pertinence | Adéquation avec les besoins et les axes de veille définis. |
+| Objectivité | Identification des biais éventuels et des intérêts commerciaux. |
+| Rigueur méthodologique | Identification de la méthodologie, du périmètre et des limites des études. |
+| Traçabilité | Présence de références et de données vérifiables. |
+| Recoupement | Comparaison des informations avec d'autres sources fiables. |
+
+Les informations issues des médias, des réseaux professionnels et des communautés techniques sont, lorsque nécessaire, recoupées avec des publications institutionnelles, des études ou des documentations officielles.
+
+Les publications effectivement exploitées seront référencées dans les résultats de la veille, avec leurs liens directs et leurs dates de publication ou de consultation.
+
+
+## 4. Organisation, outils et automatisation du système de veille
+
+### 4.1. Organisation de la veille
+
+Mon système de veille repose sur deux approches complémentaires :
+
+- **Veille active (méthode Pull) :** recherche ciblée d'informations, consultation des offres d'emploi, des fiches métiers, des études sectorielles et des documentations techniques.
+- **Veille automatisée (méthode Push) :** réception d'informations à partir d'alertes automatisées et d'abonnements à des sources spécialisées.
+
+Ces deux approches sont complétées par une veille quotidienne à travers les médias spécialisés, les émissions et les podcasts.
+
+### 4.2. Outils de collecte et automatisation
+
+| Outil | Utilisation |
+|---|---|
+| Google Alerts | Réception automatique d'informations à partir de mots-clés définis selon les axes de veille. |
+| Moteurs de recherche | Recherche ciblée d'études, de publications et de documentations. |
+| Plateformes d'emploi | Consultation des offres d'emploi et identification des compétences recherchées. |
+| Médias et podcasts spécialisés | Suivi régulier des actualités et des innovations. |
+
+#### Paramétrage des alertes Google Alerts
+
+
+Le 26 décembre 2026, cinq nouvelles alertes ont été créées afin de compléter le système de veille initialement mis en place lors de la mission 1 du projet BottleNeck.
+
+| Alerte | Objectif | Type de veille |
+|---|---|---|
+| Data Analyst – compétences et recrutement | Suivre les compétences recherchées et les attentes des recruteurs. | Métier |
+| Business Analyst – Data | Suivre les évolutions du métier et les compétences associées. | Métier |
+| Intelligence artificielle et analyse de données | Identifier les nouveaux usages de l'IA appliquée à la data. | Technologique |
+| Nouvelles méthodes et outils d'analyse | Identifier les innovations techniques et méthodologiques. | Technologique |
+| Banque, data et transformation numérique | Suivre les évolutions du secteur bancaire liées à la data. | Métier et technologique |
+
+**Paramètres retenus :**
+
+- Fréquence : une fois par jour maximum.
+- Sources : automatique.
+- Langue : français.
+- Région : France.
+- Nombre de résultats : uniquement les meilleurs résultats.
+- Mode de réception : courrier électronique.
+
+Le système comprend désormais huit alertes, dont trois dédiées à la mission 1 et cinq dédiées à la mission 2.
+
+### 4.3. Centralisation et traitement des informations
+
+Les informations collectées sont traitées selon les étapes suivantes :
+
+1. Collecte des informations.
+2. Tri selon leur pertinence.
+3. Vérification de la fiabilité des sources.
+4. Classement par thématique.
+5. Analyse et comparaison des informations.
+6. Synthèse et exploitation des résultats.
+
+Les informations retenues sont recensées dans un tableau de suivi permettant d'assurer leur traçabilité.
+
+### 4.4. Fréquence de consultation
+
+| Fréquence prévue | Activité |
+|---|---|
+| Quotidienne | Suivi des actualités et consultation des alertes reçues. |
+| Hebdomadaire | Recherches ciblées, consultation des offres d'emploi et sélection des publications pertinentes. |
+| Mensuelle | Synthèse des informations, actualisation des connaissances et réévaluation des axes de veille. |
+
+
+## 5. Critères de sélection et d'évaluation
+
+## 6. Résultats de la veille métier
+
+## 7. Résultats de la veille technologique et nouvelles méthodes d'analyse
+
+## 8. Exploitation des résultats et justification des choix
+
+## 9. Actualisation et amélioration continue
+
+## Annexes et preuves
