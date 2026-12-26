@@ -280,7 +280,7 @@ et les gains de temps en conditions réelles restent
 | Application Streamlit | Interface interactive de pilotage des stocks et d'analyse des ventes | |
 | Code source Streamlit | Script Python de l'application | |
 | Fichier Excel | Restitution des résultats et tableaux d'analyse | |
-| Support de formation PowerPoint | Accompagnement des utilisateurs non techniques | |
+| Support de formation PowerPoint | Accompagnement des utilisateurs non techniques | [Consulter le support (PDF)](./Formation/Hamidouche_Imane_support_formation_P13_actualise.pptx.pdf) |
 | Données sources | Fichiers ERP, Web et Liaison | |
 | Données préparées | Fichiers nécessaires à la reproductibilité des analyses | |
 
