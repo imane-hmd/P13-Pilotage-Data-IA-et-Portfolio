@@ -377,6 +377,75 @@ Cette analyse repose sur un échantillon de cinq offres et ne prétend pas être
 
 
 ## 7. Résultats de la veille technologique et nouvelles méthodes d'analyse
+### 7.1. Comparaison des outils et méthodes d'analyse
+
+La veille technologique s'appuie notamment sur les recherches et les expérimentations réalisées dans le cadre de la mission 1 du projet 13, consacrée à l'amélioration du projet BottleNeck.
+
+Elle vise à identifier des solutions permettant de fiabiliser les données, d'améliorer les méthodes d'analyse, d'automatiser certaines tâches et de faciliter l'exploitation des résultats par les utilisateurs.
+
+#### Tableau comparatif des solutions
+
+| Outil ou méthode | Besoin identifié | Avantages | Limites et points de vigilance |
+|---|---|---|---|
+| Pandas | Préparation et contrôle qualité des données | Flexibilité, gratuité, reproductibilité, automatisation des contrôles | Nécessite des compétences Python et la définition des règles de contrôle |
+| Pandera | Validation automatisée des données | Formalisation des règles de qualité, détection des anomalies, réutilisation des contrôles | Bibliothèque supplémentaire à maîtriser et à maintenir |
+| ChatGPT | Assistance à l'analyse et à la programmation | Aide à la génération de code, à la documentation et à l'identification de pistes d'amélioration | Risque d'erreurs, nécessité de vérifier les résultats, confidentialité des données et consommation de ressources |
+| Streamlit | Restitution interactive des résultats | Création d'interfaces Python, accès facilité aux résultats pour les utilisateurs non techniques | Maintenance du code, sécurisation du déploiement et vérification de l'accessibilité |
+| Analyse ABC | Priorisation de la gestion des stocks | Identification des références prioritaires et aide à la décision | Résultats dépendants de l'indicateur retenu et de la période analysée |
+| Couverture de stock | Identification des risques de rupture et de surstock | Indicateur opérationnel facilitant le pilotage des stocks | Sensibilité aux variations des ventes, à la saisonnalité et à la profondeur de l'historique |
+
+#### Sources techniques de référence
+
+- [Documentation officielle Pandas](https://pandas.pydata.org/docs/)
+- [Documentation officielle Pandera](https://pandera.readthedocs.io/)
+- [OpenAI – ChatGPT](https://openai.com/chatgpt/overview/)
+- [Documentation officielle Streamlit](https://docs.streamlit.io/)
+
+#### Développement durable et usage responsable
+
+Le choix des solutions doit également prendre en compte la sobriété numérique, la sécurité des données, l'accessibilité et la maintenabilité.
+
+L'utilisation d'outils adaptés à la volumétrie des données, la limitation des traitements inutiles et le recours raisonné à l'intelligence artificielle contribuent à une démarche numérique responsable.
+
+### 7.2. Expérimentation et évaluation des solutions
+
+Les solutions identifiées lors de la veille technologique ont fait l'objet d'expérimentations dans le cadre de l'amélioration du projet BottleNeck (mission 1 du projet 13).
+
+| Solution | Choix effectué | Résultats et apports |
+|---|---|---|
+| Pandas | Retenu | Automatisation des contrôles et identification des anomalies dans les données |
+| Pandera | Solution alternative étudiée | Identification d'une approche structurée de validation des données |
+| ChatGPT | Retenu comme assistant | Assistance à la programmation, à l'analyse et à l'identification de pistes d'amélioration, avec vérification humaine |
+| Streamlit | Retenu | Création d'une application interactive facilitant l'exploitation des résultats par les utilisateurs non techniques |
+| Analyse ABC | Retenue | Priorisation des références pour faciliter la gestion des stocks |
+| Couverture de stock | Méthode améliorée | Adaptation du calcul à la période réelle des ventes et prise en compte des cas particuliers |
+
+#### Évaluation des impacts
+
+Les expérimentations ont permis :
+
+- De renforcer la fiabilité des données.
+- D'améliorer les méthodes d'analyse et les indicateurs de pilotage.
+- De faciliter l'accès aux résultats pour les utilisateurs non techniques.
+- De renforcer la reproductibilité des traitements.
+- D'identifier les besoins d'accompagnement et de formation des utilisateurs, en tenant compte des principes d'accessibilité.
+
+Les expérimentations, les tests, les justifications des choix techniques et le mini-plan de formation sont documentés dans les livrables de la mission 1 du projet 13.
+
+### 7.3. Perspectives d'évolution
+
+Dans une démarche d'amélioration continue, plusieurs pistes de veille technologique ont été identifiées :
+
+| Outil ou méthode | Intérêt pour la pratique professionnelle | Source de référence |
+|---|---|---|
+| DuckDB | Analyse de données avec SQL et traitement local sans infrastructure complexe | [Documentation officielle](https://duckdb.org/docs/) |
+| Polars | Optimisation des traitements sur des volumes de données importants | [Documentation officielle](https://docs.pola.rs/) |
+| Microsoft Fabric | Intégration, traitement, analyse et restitution des données dans un environnement unifié | [Microsoft Learn](https://learn.microsoft.com/fr-fr/fabric/) |
+| Détection statistique des anomalies | Identification des valeurs atypiques et amélioration des contrôles qualité | [NIST](https://www.itl.nist.gov/div898/handbook/) |
+
+Ces pistes feront l'objet d'une évaluation en fonction des besoins métiers, des gains attendus, des coûts, de la sécurité des données et de leur impact environnemental.
+
+À ce stade, elles constituent des axes d'exploration et n'ont pas fait l'objet de nouvelles expérimentations.
 
 ## 8. Exploitation des résultats et justification des choix
 
