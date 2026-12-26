@@ -237,3 +237,10 @@ Les informations retenues sont recensées dans un tableau de suivi permettant d'
 ## 9. Actualisation et amélioration continue
 
 ## Annexes et preuves
+
+### Annexe A – Automatisation de la veille
+
+**Figure A1 – Alertes Google Alerts configurées**
+
+![Capture des alertes Google Alerts](Annexes/Google_Alerts_Mission_2.png)
+
