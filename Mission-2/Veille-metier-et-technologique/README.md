@@ -432,6 +432,19 @@ Les expérimentations ont permis :
 
 Les expérimentations, les tests, les justifications des choix techniques et le mini-plan de formation sont documentés dans les livrables de la mission 1 du projet 13.
 
+#### Preuves de mise en application de la veille technologique
+
+| Réalisations | Preuves associées |
+|---|---|
+| Expérimentations et amélioration des méthodes d'analyse | [Notebook Python amélioré](../../Mission-1/Livrables/Hamidouche_Imane_1_projet%20ameliore_122026.ipynb) |
+| Comparaison des solutions, justification des choix et évaluation des impacts | [Documentation de la démarche](../../Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
+| Mise en œuvre de Streamlit | [Application interactive](https://bottleneck-pilotage-stocks-imane.streamlit.app) |
+| Implémentation technique | [Code source Python](../../Mission-1/Application-Streamlit/app_bottleneck.py) |
+| Restitution des résultats | [Fichier Excel](../../Mission-1/Application-Streamlit/BottleNeck_Streamlit.xlsx) |
+| Formation et accompagnement des utilisateurs non techniques | [Support de formation](../../Mission-1/Formation/Hamidouche_Imane_support_formation_P13_actualise.pptx.pdf) |
+
+[Consulter le projet BottleNeck – Mission 1](../../Mission-1/README.md)
+
 ### 7.3. Perspectives d'évolution
 
 Dans une démarche d'amélioration continue, plusieurs pistes de veille technologique ont été identifiées :
