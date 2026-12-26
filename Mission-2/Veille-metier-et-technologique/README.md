@@ -228,6 +228,36 @@ Les informations retenues sont recensées dans un tableau de suivi permettant d'
 
 ## 5. Critères de sélection et d'évaluation
 
+
+### 5.1. Critères d'évaluation de la veille métier
+
+| Critère | Objectif |
+|---|---|
+| Demande du marché | Identifier les métiers recherchés et les opportunités professionnelles. |
+| Évolution des métiers | Comprendre les transformations des métiers de la data. |
+| Compétences recherchées | Identifier les attentes techniques, métiers et comportementales des recruteurs. |
+| Adéquation avec mon parcours | Identifier mes atouts et les compétences acquises au regard des attentes du marché. |
+| Adéquation avec mes aspirations professionnelles | Identifier les métiers, les secteurs d'activité et les missions en accord avec mes valeurs, mes centres d'intérêt et mes objectifs professionnels. |
+| Actualisation des compétences | Identifier les compétences à développer ou à renforcer. |
+
+### 5.2. Critères d'évaluation de la veille technologique
+
+| Critère | Objectif |
+|---|---|
+| Pertinence métier | Répondre aux besoins des utilisateurs. |
+| Qualité et fiabilité | Garantir la robustesse des résultats et identifier les biais. |
+| Performance | Évaluer les gains de temps et d'efficacité. |
+| Coût | Évaluer les ressources nécessaires. |
+| Reproductibilité | Permettre la réexécution des analyses. |
+| Maintenabilité | Faciliter l'évolution des solutions. |
+| Sécurité et conformité | Protéger les données et respecter la réglementation. |
+| Accessibilité | Faciliter l'utilisation par tous les publics. |
+| Sobriété numérique | Prendre en compte l'impact environnemental. |
+| Facilité de prise en main | Évaluer les besoins d'accompagnement et de formation. |
+
+Ces critères constituent une grille d'analyse permettant de comparer les informations, les outils et les méthodes identifiés lors de la veille, de justifier les choix retenus et d'inscrire cette démarche dans une logique d'amélioration continue.
+
+
 ## 6. Résultats de la veille métier
 
 ## 7. Résultats de la veille technologique et nouvelles méthodes d'analyse
