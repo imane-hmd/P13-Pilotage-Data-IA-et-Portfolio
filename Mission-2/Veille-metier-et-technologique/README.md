@@ -327,3 +327,23 @@ La concentration des offres en Île-de-France constitue également un élément 
 ![Méthodologie du taux d'évolution](Annexes/OPIIEC_Methodologie_Evolution.png)
 
 
+#### B.2. Tendances du marché de l'emploi cadre – APEC
+
+**Source :** APEC – Quels sont les cadres qui seront les plus recrutés en 2026 ?  
+**Date de publication :** 17 juillet 2026  
+**Date de consultation :** 26 décembre 2026
+
+**Figure B4 – Prévisions de recrutement par fonction**
+
+![Prévisions de recrutement](Annexes/APEC_Previsions_Recrutement_2026.png)
+
+**Figure B5 – Analyse des tendances de recrutement**
+
+![Analyse des tendances](Annexes/APEC_Analyse_Tendances_2026.png)
+
+**Figure B6 – Source et date de l'étude de référence**
+
+![Source de l'étude](Annexes/APEC_Source_Etude_2026.png)
+
+
+
