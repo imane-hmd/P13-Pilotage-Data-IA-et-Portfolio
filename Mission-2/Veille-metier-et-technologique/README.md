@@ -274,3 +274,24 @@ Ces critères constituent une grille d'analyse permettant de comparer les inform
 
 ![Capture des alertes Google Alerts](Annexes/Google_Alerts_Mission_2.png)
 
+
+### Annexe B – Résultats de la veille métier
+
+#### B.1. Tendances de recrutement – OPIIEC
+
+**Source :** OPIIEC – Fiche métier Business - Data Analyst  
+**Date de consultation :** 26 décembre 2026
+
+**Figure B1 – Tendances de recrutement**
+
+![Tendances de recrutement](Annexes/OPIIEC_Tendances_Recrutement.png)
+
+**Figure B2 – Méthodologie du volume des offres d'emploi**
+
+![Méthodologie du volume](Annexes/OPIIEC_Methodologie_Volume.png)
+
+**Figure B3 – Méthodologie du taux d'évolution**
+
+![Méthodologie du taux d'évolution](Annexes/OPIIEC_Methodologie_Evolution.png)
+
+
