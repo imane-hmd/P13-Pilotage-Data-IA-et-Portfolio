@@ -109,7 +109,8 @@ accède à une présentation détaillée comprenant :
 
 | N° du projet | Intitulé du projet | Outils principaux |
 |---|---|---|
-| | | |
+| P12 | [Détection automatique de faux billets](https://github.com/imane-hmd/P12-Detection-Faux-Billets) | Python, Jupyter, Scikit-learn |
+| P13 | [Pilotage d'un projet data augmenté avec l'IA et création du portfolio](https://github.com/imane-hmd/P13-Pilotage-Data-IA-et-Portfolio) | Python, Pandas, ChatGPT, Streamlit, Excel, GitHub |
 
 ### Référentiel des compétences et preuves associées
 
