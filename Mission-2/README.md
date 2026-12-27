@@ -120,8 +120,7 @@ mise en pratique.
 Ce référentiel est accessible depuis le portfolio
 professionnel.
 
-[Consulter le référentiel des compétences et preuves associées](https://github.com/imane-hmd#compétences-et-preuves-associées)
-
+[Consulter le référentiel des compétences et preuves associées](https://github.com/imane-hmd/imane-hmd/blob/main/README.md#compétences-et-preuves-associées)
 ## 4. Veille métier et technologique
 
 Le système de veille métier et technologique fait partie
