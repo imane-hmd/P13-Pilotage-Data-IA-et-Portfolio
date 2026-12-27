@@ -90,7 +90,7 @@ et à la compréhension des contenus par différents publics.
 
 ### Présentation des projets
 
-Les douze projets recensés ci-dessous illustrent les
+Les projets recensés ci-dessous illustrent les
 compétences acquises au cours de ma formation Data Analyst.
 
 En cliquant sur l'intitulé de chaque projet, le lecteur
@@ -109,6 +109,7 @@ accède à une présentation détaillée comprenant :
 
 | N° du projet | Intitulé du projet | Outils principaux |
 |---|---|---|
+| P8 | [Analyse de l'évolution des profils sociodémographiques](https://github.com/imane-hmd/p8-dbt-students/blob/main/PORTFOLIO.md) | SQL, Snowflake, dbt, Python, GitHub |
 | P10 | [Étude sur l'accès à l'eau potable](https://github.com/imane-hmd/P10-Etude-Eau-Potable) | Power BI, Power Query, DAX |
 | P11 | [Étude de marché à l'international](https://github.com/imane-hmd/P11-Etude-de-Marche) | Python, Jupyter, ACP, CAH, K-Means |
 | P12 | [Détection automatique de faux billets](https://github.com/imane-hmd/P12-Detection-Faux-Billets) | Python, Jupyter, Scikit-learn |
