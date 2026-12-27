@@ -115,6 +115,7 @@ accède à une présentation détaillée comprenant :
 | P6 | [Optimisation de la gestion des données d'une boutique – BottleNeck](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck) | Python, Pandas, Jupyter, Matplotlib, Seaborn, Plotly |
 | P7 | [Création d'un tableau de bord dynamique Sanitoral](https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral) | Power BI, Power Query, DAX, RLS |
 | P8 | [Analyse de l'évolution des profils sociodémographiques](https://github.com/imane-hmd/p8-dbt-students/blob/main/PORTFOLIO.md) | SQL, Snowflake, dbt, Python, GitHub |
+| P9 | [Analyse des ventes d'une librairie – Lapage](https://github.com/imane-hmd/P9-Analyse-Ventes-Librairie) | Python, Pandas, Jupyter, Matplotlib, Seaborn, SciPy |
 | P10 | [Étude sur l'accès à l'eau potable](https://github.com/imane-hmd/P10-Etude-Eau-Potable) | Power BI, Power Query, DAX |
 | P11 | [Étude de marché à l'international](https://github.com/imane-hmd/P11-Etude-de-Marche) | Python, Jupyter, ACP, CAH, K-Means |
 | P12 | [Détection automatique de faux billets](https://github.com/imane-hmd/P12-Detection-Faux-Billets) | Python, Jupyter, Scikit-learn |
