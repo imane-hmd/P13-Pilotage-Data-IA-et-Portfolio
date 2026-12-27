@@ -27,7 +27,7 @@ l'exploitation de ses données et optimiser la gestion
 de ses stocks.
 
 Dans le cadre du projet 13, j'ai repris un projet
-d'analyse de données existant afin de l'améliorer
+d'analyse de données existant, le [projet 6 – Optimisation de la gestion des données de BottleNeck](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck), afin de l'améliorer
 à l'aide de nouvelles méthodes d'analyse et de
 l'intelligence artificielle.
 
