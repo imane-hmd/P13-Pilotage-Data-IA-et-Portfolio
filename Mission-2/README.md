@@ -109,6 +109,7 @@ accède à une présentation détaillée comprenant :
 
 | N° du projet | Intitulé du projet | Outils principaux |
 |---|---|---|
+| P4 | [Réalisation d'une étude de santé publique – FAO](https://github.com/imane-hmd/P4-Realisation-Etude-Sante-Publique-FAO) | Python, Pandas, Jupyter, NumPy, Matplotlib, Seaborn |
 | P5 | [Création et utilisation d'une base de données immobilière avec SQL](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL) | SQL, Databricks, MySQL Workbench, Python, Pandas |
 | P6 | [Optimisation de la gestion des données d'une boutique – BottleNeck](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck) | Python, Pandas, Jupyter, Matplotlib, Seaborn, Plotly |
 | P7 | [Création d'un tableau de bord dynamique Sanitoral](https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral) | Power BI, Power Query, DAX, RLS |
