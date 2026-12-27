@@ -109,6 +109,7 @@ accède à une présentation détaillée comprenant :
 
 | N° du projet | Intitulé du projet | Outils principaux |
 |---|---|---|
+| P5 | [Création et utilisation d'une base de données immobilière avec SQL](https://github.com/imane-hmd/P5-Creation-Base-de-Donnees-Immobiliere-SQL) | SQL, Databricks, MySQL Workbench, Python, Pandas |
 | P6 | [Optimisation de la gestion des données d'une boutique – BottleNeck](https://github.com/imane-hmd/P6-Optimisation-Gestion-Donnees-BottleNeck) | Python, Pandas, Jupyter, Matplotlib, Seaborn, Plotly |
 | P7 | [Création d'un tableau de bord dynamique Sanitoral](https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral) | Power BI, Power Query, DAX, RLS |
 | P8 | [Analyse de l'évolution des profils sociodémographiques](https://github.com/imane-hmd/p8-dbt-students/blob/main/PORTFOLIO.md) | SQL, Snowflake, dbt, Python, GitHub |
