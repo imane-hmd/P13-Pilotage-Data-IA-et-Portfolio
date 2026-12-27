@@ -109,6 +109,7 @@ accède à une présentation détaillée comprenant :
 
 | N° du projet | Intitulé du projet | Outils principaux |
 |---|---|---|
+| P7 | [Création d'un tableau de bord dynamique Sanitoral](https://github.com/imane-hmd/P7-Creation-Tableau-de-Bord-Sanitoral) | Power BI, Power Query, DAX, RLS |
 | P8 | [Analyse de l'évolution des profils sociodémographiques](https://github.com/imane-hmd/p8-dbt-students/blob/main/PORTFOLIO.md) | SQL, Snowflake, dbt, Python, GitHub |
 | P10 | [Étude sur l'accès à l'eau potable](https://github.com/imane-hmd/P10-Etude-Eau-Potable) | Power BI, Power Query, DAX |
 | P11 | [Étude de marché à l'international](https://github.com/imane-hmd/P11-Etude-de-Marche) | Python, Jupyter, ACP, CAH, K-Means |
