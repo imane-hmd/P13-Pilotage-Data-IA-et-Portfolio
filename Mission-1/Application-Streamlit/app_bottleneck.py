@@ -3,6 +3,7 @@
 
 import streamlit as st
 import pandas as pd
+from pathlib import Path
 
 st.set_page_config(
     page_title="BottleNeck - Pilotage des stocks",
@@ -13,11 +14,22 @@ st.title("BottleNeck - Pilotage des stocks")
 
 st.write("Bienvenue dans l'outil d'aide à la décision pour la gestion des stocks.")
 
-# Importation du fichier Excel
+# Chargement automatique du fichier Excel de démonstration
+# Le chemin est relatif au script, indépendamment du dossier de lancement.
+fichier_par_defaut = Path(__file__).resolve().with_name("BottleNeck_Streamlit.xlsx")
+
+# Un fichier importé manuellement reste prioritaire.
 fichier = st.file_uploader(
-    "Importer le fichier Excel BottleNeck",
+    "Importer un autre fichier Excel BottleNeck (facultatif)",
     type=["xlsx"]
 )
+
+chargement_automatique = fichier is None and fichier_par_defaut.is_file()
+
+if chargement_automatique:
+    fichier = fichier_par_defaut
+elif fichier is None:
+    st.info("Le fichier de démonstration est indisponible. Importez un fichier Excel BottleNeck pour continuer.")
 
 if fichier is not None:
 
@@ -48,7 +60,10 @@ if fichier is not None:
                  + ", ".join(feuilles_manquantes))
         st.stop()
 
-    st.success("Fichier importé avec succès. Les six feuilles attendues sont présentes.")
+    if chargement_automatique:
+        st.success("Fichier de démonstration chargé automatiquement. Les six feuilles attendues sont présentes.")
+    else:
+        st.success("Fichier importé avec succès. Les six feuilles attendues sont présentes.")
 
     # Récupération des données
     stock_erp = donnees["Stock_ERP"]
