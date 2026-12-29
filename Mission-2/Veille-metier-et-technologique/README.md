@@ -373,7 +373,7 @@ Ces résultats soulignent l'intérêt d'un profil associant expertise métier, c
 
 #### Limites de l'analyse
 
-Cette analyse repose sur un échantillon de cinq offres et ne prétend pas être représentative de l'ensemble du marché du travail. Les annonces étant temporaires, leur contenu est susceptible de ne plus être accessible ultérieurement.
+Cette analyse repose sur un échantillon de six offres et ne prétend pas être représentative de l'ensemble du marché du travail. Les annonces étant temporaires, leur contenu est susceptible de ne plus être accessible ultérieurement.
 
 
 ## 7. Résultats de la veille technologique et nouvelles méthodes d'analyse
