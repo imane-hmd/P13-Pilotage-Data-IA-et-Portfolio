@@ -365,7 +365,7 @@ L'utilisation des mots-clés et des filtres proposés par les plateformes de rec
 
 L'analyse des six offres met en évidence trois catégories de compétences complémentaires :
 
-- **Compétences techniques :** SQL, présent dans les six offres, outils de visualisation, traitement et qualité des données, automatisation et maîtrise des environnements technologiques.
+- **Compétences techniques :** SQL, présent dans cinq des six offres, outils de visualisation, traitement et qualité des données, automatisation et maîtrise des environnements technologiques.
 - **Compétences métiers :** compréhension des besoins, définition des indicateurs, aide à la décision, amélioration des processus et accompagnement des utilisateurs.
 - **Compétences comportementales :** communication, rigueur, autonomie, curiosité, collaboration et capacité de synthèse.
 
