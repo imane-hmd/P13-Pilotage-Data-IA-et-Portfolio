@@ -217,6 +217,46 @@ Les informations collectées sont traitées selon les étapes suivantes :
 
 Les informations retenues sont recensées dans un tableau de suivi permettant d'assurer leur traçabilité.
 
+#### Exemple d'application du tableau de suivi
+
+**Date de réception :** 29 décembre 2026  
+**Alerte Google :** « intelligence artificielle » « analyse de données »  
+**Nombre de résultats reçus :** 8
+
+Cet exemple de traitement, réalisé avec l'appui de l'IA et soumis à une validation humaine, illustre le passage de la collecte automatisée à l'exploitation professionnelle d'une information.
+
+**1. Tri initial et classement thématique**
+
+| Sujet de l'article | Thématique | Décision de tri |
+|---|---|---|
+| Réglementation de l'IA en Chine | Réglementation internationale | À approfondir ultérieurement |
+| Acquisition de Graphext par Indra | Innovation technologique | À conserver |
+| IA appliquée à la recherche clinique | Nouvelles méthodes d'analyse | À conserver |
+| Incident de sécurité chez Mistral AI | IA et confidentialité | Retenu pour analyse approfondie |
+| Omnibus numérique européen | Réglementation | À conserver |
+| Proposition d'une agence américaine de régulation de l'IA | Réglementation internationale | Non prioritaire |
+| Directive NIS 2 | Cybersécurité et conformité | À conserver |
+| Incident sur Claude Code et Cowork | Fiabilité des outils IA | À conserver |
+
+Le tri initial repose sur les titres et les extraits de l'alerte. Seul l'article sélectionné ci-dessous a fait l'objet d'une vérification approfondie dans le cadre de cet exemple.
+
+**2. Vérification, analyse et exploitation de l'information retenue**
+
+| Élément de suivi | Résultat |
+|---|---|
+| Date de réception | 29 décembre 2026 |
+| Date de publication | 28 décembre 2026 |
+| Source principale | [IT Social – Incident de sécurité chez Mistral AI](https://itsocial.fr/cybersecurite/cybersecurite-actualites/mistral-vibe-intrusion-environnements-developpement/) |
+| Axe de veille | Technologique et transversal : sécurité, confidentialité et usage responsable de l'IA |
+| Pertinence | Sujet directement lié aux risques associés à l'utilisation d'assistants IA dans les activités d'analyse de données. |
+| Vérification des sources | Publication récente d'un média spécialisé, recoupée avec [Numerama](https://www.numerama.com/cyberguerre/2408713-cinquante-jours-plus-tard-mistral-ai-previent-des-utilisateurs-de-son-assistant-ia-vibe-quun-intrus-a-pu-acceder-a-leurs-fichiers-sans-savoir-dire-lesquels-ont-ete-copies.html) et [ZDNet](https://www.zdnet.fr/actualites/mistral-pirate-les-utilisateurs-de-vibe-invites-a-changer-leurs-cles-510998.htm). Aucun communiqué officiel public détaillant directement l'incident n'a été retrouvé lors de cette vérification. |
+| Analyse | L'incident rapporté illustre le risque d'exposition potentielle de fichiers et d'identifiants confiés à des assistants IA. La nature exacte des fichiers éventuellement copiés reste incertaine. |
+| Exploitation professionnelle | Renforcer la vigilance concernant la confidentialité des données transmises aux assistants IA, notamment dans le secteur bancaire. |
+| Recommandation | Privilégier, lorsque le contexte le permet, des données anonymisées ou fictives et des outils expressément autorisés par l'entreprise. |
+| Décision | Information retenue pour le suivi des bonnes pratiques de sécurité et d'utilisation responsable de l'IA. |
+
+Cet exemple permet de matérialiser les six étapes de la démarche. Le traitement régulier des autres informations reçues et l'évaluation de leur utilité se poursuivront dans le cadre du système de veille.
+
 ### 4.4. Fréquence de consultation
 
 | Fréquence prévue | Activité |
