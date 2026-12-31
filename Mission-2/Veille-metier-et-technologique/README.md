@@ -183,14 +183,14 @@ Ces deux approches sont complétées par une veille quotidienne à travers les m
 #### Paramétrage des alertes Google Alerts
 
 
-Le 26 décembre 2026, cinq nouvelles alertes ont été créées afin de compléter le système de veille initialement mis en place lors de la mission 1 du projet BottleNeck.
+Le 26 décembre 2026, cinq nouvelles alertes ont été créées afin de compléter le système de veille initialement mis en place lors de la mission 1 du projet BottleNeck. Le 31 décembre 2026, les requêtes ont été ajustées pour supprimer les doublons entre les deux missions et mieux cibler le projet professionnel.
 
 | Alerte | Objectif | Type de veille |
 |---|---|---|
-| Data Analyst – compétences et recrutement | Suivre les compétences recherchées et les attentes des recruteurs. | Métier |
-| Business Analyst – Data | Suivre les évolutions du métier et les compétences associées. | Métier |
-| Intelligence artificielle et analyse de données | Identifier les nouveaux usages de l'IA appliquée à la data. | Technologique |
-| Nouvelles méthodes et outils d'analyse | Identifier les innovations techniques et méthodologiques. | Technologique |
+| Business Analyst – analyse des processus | Suivre les méthodes d'analyse et d'amélioration des processus métier. | Métier |
+| Analyse de données – nouvelles méthodes | Identifier les évolutions techniques et méthodologiques. | Technologique |
+| Data Analyst ou Business Analyst – compétences et recrutement | Identifier les compétences recherchées et les attentes des recruteurs. | Métier |
+| Data Analyst ou Business Analyst – junior | Suivre les opportunités et les attentes des employeurs pour les postes juniors. | Métier |
 | Banque, data et transformation numérique | Suivre les évolutions du secteur bancaire liées à la data. | Métier et technologique |
 
 **Paramètres retenus :**
@@ -222,6 +222,8 @@ Les informations retenues sont recensées dans un tableau de suivi permettant d'
 **Date de réception :** 29 décembre 2026  
 **Alerte Google :** « intelligence artificielle » « analyse de données »  
 **Nombre de résultats reçus :** 8
+
+Cette alerte faisait partie du paramétrage initial de la mission 2. Depuis l'ajustement du 31 décembre 2026, le thème « intelligence artificielle et analyse de données » est suivi dans la mission 1 afin d'éviter une redondance. L'exemple du 29 décembre est conservé comme trace de la démarche de traitement des informations.
 
 Cet exemple de traitement, réalisé avec l'appui de l'IA et soumis à une validation humaine, illustre le passage de la collecte automatisée à l'exploitation professionnelle d'une information.
 
@@ -557,7 +559,7 @@ Le système de veille sera régulièrement réévalué afin de maintenir la pert
 
 ### Annexe A – Automatisation de la veille
 
-**Figure A1 – Alertes Google Alerts configurées**
+**Figure A1 – Configuration actualisée des alertes Google Alerts au 31 décembre 2026**
 
 ![Capture des alertes Google Alerts](Annexes/Google_Alerts_Mission_2.png)
 
