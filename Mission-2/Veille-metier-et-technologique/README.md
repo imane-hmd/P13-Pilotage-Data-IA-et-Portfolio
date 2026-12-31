@@ -17,7 +17,7 @@
 5. [Critères de sélection et d'évaluation](#5-critères-de-sélection-et-dévaluation)
 6. [Résultats de la veille métier](#6-résultats-de-la-veille-métier)
 7. [Résultats de la veille technologique et nouvelles méthodes d'analyse](#7-résultats-de-la-veille-technologique-et-nouvelles-méthodes-danalyse)
-8. [Exploitation des résultats et justification des choix](#8-exploitation-des-résultats-et-justification-des-choix)
+8. [Exploitation des résultats de la veille](#8-exploitation-des-résultats-de-la-veille)
 9. [Actualisation et amélioration continue](#9-actualisation-et-amélioration-continue)
 10. [Annexes et preuves](#annexes-et-preuves)
 ---
@@ -598,7 +598,7 @@ Les résultats de cette veille permettent :
 
 Ces résultats reposent sur une analyse documentaire des sources consultées. Les expérimentations et formations envisagées constituent des perspectives d'approfondissement et n'ont pas encore été réalisées dans ce cadre.
 
-## 8. Exploitation des résultats et justification des choix
+## 8. Exploitation des résultats de la veille
 ### 8.1. Positionnement professionnel
 
 Les résultats de la veille métier confortent mon intérêt pour les fonctions de Data Analyst et de Business Analyst orienté Data.
@@ -622,12 +622,6 @@ Les compétences identifiées lors de la veille orientent la construction de mon
 | Intelligence artificielle | Utilisation raisonnée de l'IA et validation des résultats |
 
 Chaque compétence sera associée à des preuves concrètes issues des projets présentés dans mon portfolio.
-
-### 8.3. Justification des choix technologiques
-
-Les solutions retenues dans le cadre du projet BottleNeck répondent à des besoins métiers identifiés et s'appuient sur une démarche comparative et expérimentale.
-
-Les choix privilégient la pertinence métier, la fiabilité, la reproductibilité, la facilité d'utilisation, la maîtrise des coûts et un usage responsable des ressources numériques.
 
 ## 9. Actualisation et amélioration continue
 
