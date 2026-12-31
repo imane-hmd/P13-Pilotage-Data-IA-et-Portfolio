@@ -419,88 +419,184 @@ Cette analyse repose sur un échantillon de six offres et ne prétend pas être 
 
 
 ## 7. Résultats de la veille technologique et nouvelles méthodes d'analyse
-### 7.1. Comparaison des outils et méthodes d'analyse
 
-La veille technologique s'appuie notamment sur les recherches et les expérimentations réalisées dans le cadre de la mission 1 du projet 13, consacrée à l'amélioration du projet BottleNeck.
+La veille technologique vise à suivre les innovations et les évolutions des technologies, des outils et des méthodes d'analyse dans les métiers de la Data, à actualiser mes connaissances et à identifier les compétences à développer dans le cadre de mon évolution professionnelle vers les fonctions de Data Analyst et de Business Analyst orienté Data.
 
-Elle vise à identifier des solutions permettant de fiabiliser les données, d'améliorer les méthodes d'analyse, d'automatiser certaines tâches et de faciliter l'exploitation des résultats par les utilisateurs.
+### 7.1. Évolutions technologiques et nouvelles méthodes d'analyse identifiées
 
-#### Tableau comparatif des solutions
+**Date de consultation :** 1er janvier 2027.
 
-| Outil ou méthode | Besoin identifié | Avantages | Limites et points de vigilance |
-|---|---|---|---|
-| Pandas | Préparation et contrôle qualité des données | Flexibilité, gratuité, reproductibilité, automatisation des contrôles | Nécessite des compétences Python et la définition des règles de contrôle |
-| Pandera | Validation automatisée des données | Formalisation des règles de qualité, détection des anomalies, réutilisation des contrôles | Bibliothèque supplémentaire à maîtriser et à maintenir |
-| ChatGPT | Assistance à l'analyse et à la programmation | Aide à la génération de code, à la documentation et à l'identification de pistes d'amélioration | Risque d'erreurs, nécessité de vérifier les résultats, confidentialité des données et consommation de ressources |
-| Streamlit | Restitution interactive des résultats | Création d'interfaces Python, accès facilité aux résultats pour les utilisateurs non techniques | Maintenance du code, sécurisation du déploiement et vérification de l'accessibilité |
-| Analyse ABC | Priorisation de la gestion des stocks | Identification des références prioritaires et aide à la décision | Résultats dépendants de l'indicateur retenu et de la période analysée |
-| Couverture de stock | Identification des risques de rupture et de surstock | Indicateur opérationnel facilitant le pilotage des stocks | Sensibilité aux variations des ventes, à la saisonnalité et à la profondeur de l'historique |
+Les informations présentées ci-dessous ont été collectées à partir de publications et de documentations officielles dans le cadre de la veille active (méthode Pull), en complément du dispositif d'alertes automatisées. Les dates indiquées correspondent aux publications ou aux annonces de disponibilité, et non à des dates de réception d'alertes.
 
-#### Sources techniques de référence
+#### A. Émergence des agents IA dans l'analyse de données
 
-- [Documentation officielle Pandas](https://pandas.pydata.org/docs/)
-- [Documentation officielle Pandera](https://pandera.readthedocs.io/)
-- [OpenAI – ChatGPT](https://openai.com/chatgpt/overview/)
-- [Documentation officielle Streamlit](https://docs.streamlit.io/)
+**Axe de veille :** intelligence artificielle appliquée aux métiers de la Data et évolution des méthodes d'analyse.
 
-#### Développement durable et usage responsable
+L'IA agentique constitue un axe important de veille, car elle fait évoluer les modalités d'accès aux données et les possibilités d'automatisation de certaines tâches analytiques.
 
-Le choix des solutions doit également prendre en compte la sobriété numérique, la sécurité des données, l'accessibilité et la maintenabilité.
-
-L'utilisation d'outils adaptés à la volumétrie des données, la limitation des traitements inutiles et le recours raisonné à l'intelligence artificielle contribuent à une démarche numérique responsable.
-
-### 7.2. Expérimentation et évaluation des solutions
-
-Les solutions identifiées lors de la veille technologique ont fait l'objet d'expérimentations dans le cadre de l'amélioration du projet BottleNeck (mission 1 du projet 13).
-
-| Solution | Choix effectué | Résultats et apports |
+| Date | Technologie | Innovation identifiée |
 |---|---|---|
-| Pandas | Retenu | Automatisation des contrôles et identification des anomalies dans les données |
-| Pandera | Solution alternative étudiée | Identification d'une approche structurée de validation des données |
-| ChatGPT | Retenu comme assistant | Assistance à la programmation, à l'analyse et à l'identification de pistes d'amélioration, avec vérification humaine |
-| Streamlit | Retenu | Création d'une application interactive facilitant l'exploitation des résultats par les utilisateurs non techniques |
-| Analyse ABC | Étudiée, non retenue | Méthode complémentaire jugée moins prioritaire au regard des besoins métier et des délais du projet |
-| Couverture de stock | Méthode améliorée | Adaptation du calcul à la période réelle des ventes et prise en compte des cas particuliers |
+| Novembre 2026 | Microsoft Fabric Data Agents | Disponibilité générale de la génération avancée de requêtes DAX, avec planification de l'analyse, examen des résultats intermédiaires et ajustement de la requête avant la réponse |
+| Décembre 2026 | Microsoft Fabric Data Agents | Disponibilité générale de nouvelles possibilités de contextualisation métier, notamment les descriptions d'objets de schéma SQL et les sujets spécialisés |
+| 9 décembre 2026 | Snowflake Cortex Sense | Mise à disposition en préversion d'une technologie permettant aux agents IA d'exploiter le contexte métier issu notamment des modèles dbt, des tableaux de bord et de la documentation |
 
-#### Évaluation des impacts
+Ces annonces illustrent une évolution vers des agents capables de traiter des demandes analytiques en plusieurs étapes, en s'appuyant davantage sur les données et le contexte métier de l'entreprise.
 
-Les expérimentations ont permis :
+**Illustration du fonctionnement d'un agent IA spécialisé dans la Data**
 
-- De renforcer la fiabilité des données.
-- D'améliorer les méthodes d'analyse et les indicateurs de pilotage.
-- De faciliter l'accès aux résultats pour les utilisateurs non techniques.
-- De renforcer la reproductibilité des traitements.
-- D'identifier les besoins d'accompagnement et de formation des utilisateurs, en tenant compte des principes d'accessibilité.
+Exemple illustratif : un utilisateur métier souhaite comprendre pourquoi les délais de traitement des dossiers ont augmenté.
 
-Les expérimentations, les tests, les justifications des choix techniques et le mini-plan de formation sont documentés dans les livrables de la mission 1 du projet 13.
+```mermaid
+flowchart TD
+    A["Utilisateur métier : pourquoi les délais de traitement ont-ils augmenté ?"] --> B["Agent IA : compréhension de la demande et planification de l'analyse"]
+    B --> C["Interrogation des données : SQL ou DAX"]
+    B --> D["Contexte et règles métier"]
+    C --> E["Analyse et génération d'une réponse"]
+    D --> E
+    E --> F["Validation humaine et interprétation métier"]
+```
 
-#### Preuves de mise en application de la veille technologique
+**Enseignement retenu :** les agents IA ouvrent des perspectives d'analyse conversationnelle et de démocratisation de l'accès aux données. Ils renforcent également l'importance de la qualité des données, de la définition des règles métier, de la sécurité et du contrôle des résultats.
 
-| Réalisations | Preuves associées |
+**Sources :**
+
+- [Microsoft Learn – Nouveautés Microsoft Fabric](https://learn.microsoft.com/fr-fr/fabric/get-started/whats-new)
+- [Microsoft Fabric – Génération avancée de SQL et de DAX dans les agents de données](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/advanced-nl2sql-and-advanced-dax-generation-in-fabric-data-agents-generally-avai/5374654)
+- [Snowflake – Cortex Sense, annonce du 9 décembre 2026](https://docs.snowflake.com/en/release-notes/2026/other/2026-12-09-cortex-sense-preview)
+
+#### B. Évolution des outils de visualisation et d'aide à la décision – Power BI
+
+**Axe de veille :** évolution des outils de visualisation et d'aide à la décision.
+
+**Publication :** 15 décembre 2026.
+
+**Source :** [Microsoft – Power BI December 2026 Feature Summary](https://community.fabric.microsoft.com/blog/fbc_pbiupdatesblog/power-bi-december-2026-feature-summary/5452242)
+
+| Nouveauté identifiée | Apport potentiel |
 |---|---|
-| Expérimentations et amélioration des méthodes d'analyse | [Notebook Python amélioré](../../Mission-1/Livrables/Hamidouche_Imane_1_projet%20ameliore_122026.ipynb) |
-| Comparaison des solutions, justification des choix et évaluation des impacts | [Documentation de la démarche](../../Mission-1/Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
-| Mise en œuvre de Streamlit | [Application interactive](https://bottleneck-pilotage-stocks-imane.streamlit.app) |
-| Implémentation technique | [Code source Python](../../Mission-1/Application-Streamlit/app_bottleneck.py) |
-| Restitution des résultats | [Fichier Excel](../../Mission-1/Application-Streamlit/BottleNeck_Streamlit.xlsx) |
-| Formation et accompagnement des utilisateurs non techniques | [Support de formation](../../Mission-1/Formation/Hamidouche_Imane_support_formation_P13_actualise.pptx.pdf) |
+| Boutons de filtrage directement intégrés aux différents visuels | Facilitation de l'exploration des données par les utilisateurs |
+| Création de rapports paginés depuis un navigateur, en disponibilité générale | Possibilité de concevoir certains rapports sans installer Power BI Report Builder |
+| Évolution du diagramme de Gantt, en préversion | Amélioration potentielle de la visualisation et du suivi des projets |
 
-[Consulter le projet BottleNeck – Mission 1](../../Mission-1/README.md)
+**Enseignement retenu :** l'actualisation régulière des connaissances sur Power BI permet d'identifier de nouvelles fonctionnalités susceptibles d'améliorer l'expérience utilisateur et les restitutions professionnelles.
 
-### 7.3. Perspectives d'évolution
+#### C. Évolution des outils de traitement des données – Pandas 3.0
 
-Dans une démarche d'amélioration continue, plusieurs pistes de veille technologique ont été identifiées :
+**Axe de veille :** évolution des outils de préparation et de traitement des données.
 
-| Outil ou méthode | Intérêt pour la pratique professionnelle | Source de référence |
+**Publication :** 21 janvier 2026.
+
+**Source :** [Documentation officielle – Pandas 3.0](https://pandas.pydata.org/pandas-docs/stable/whatsnew/v3.0.0.html)
+
+| Évolution identifiée | Apport ou point de vigilance |
+|---|---|
+| Introduction d'un type dédié aux chaînes de caractères par défaut | Évolution de la gestion des données textuelles |
+| Généralisation du mécanisme Copy-on-Write | Comportement plus prévisible lors de la modification des données |
+| Suppression de fonctionnalités précédemment dépréciées | Nécessité de vérifier la compatibilité des scripts existants |
+
+Cette évolution majeure de Pandas introduit des changements susceptibles d'affecter le fonctionnement de certains programmes développés avec les versions précédentes.
+
+**Enseignement retenu :** la maîtrise d'une bibliothèque Python implique également de suivre ses évolutions, de comprendre les changements de comportement et d'assurer la compatibilité des traitements existants.
+
+#### D. Évolution des méthodes d'analyse des processus – Object-Centric Process Mining
+
+**Axe de veille :** analyse et amélioration des processus métier.
+
+**Date de disponibilité générale indiquée par Microsoft :** 5 juin 2026.
+
+Le Process Mining orienté objets permet d'analyser les interactions entre plusieurs entités métier au sein d'un même processus, plutôt que de limiter l'analyse à un seul type de dossier.
+
+**Exemple d'application potentielle dans le secteur bancaire :** analyser les interactions entre un client, ses dossiers, ses demandes, les contrôles réalisés et les différentes étapes de validation.
+
+**Enseignement retenu :** cette approche constitue une piste intéressante pour développer des compétences à l'interface entre l'analyse de données et l'optimisation des processus métier.
+
+**Sources :**
+
+- [Microsoft – Annonce de l'analyse des processus orientée objets (page d'annonce archivée)](https://learn.microsoft.com/en-us/previous-versions/power-platform/release-plan/2025wave2/power-automate/analyze-processes-using-object-centric-process-mining)
+- [Microsoft Learn – Documentation technique sur le Process Mining orienté objets](https://learn.microsoft.com/en-us/power-automate/object-centric-overview)
+
+### 7.2. Comparaison et évaluation des outils et méthodes identifiés
+
+Les évolutions identifiées ont fait l'objet d'une évaluation documentaire selon les critères définis au point 5.2, adaptés à la nature de chaque technologie et à leur intérêt pour ma pratique professionnelle.
+
+| Évolution | Avantages identifiés | Limites et points de vigilance | Critères de sélection |
+|---|---|---|---|
+| Agents IA appliqués à la Data | Analyse conversationnelle, accès facilité aux données, automatisation de certaines tâches | Exactitude des réponses, confidentialité, droits d'accès, nécessité d'une validation humaine | Pertinence métier, fiabilité, sécurité et gouvernance |
+| Nouvelles fonctionnalités Power BI | Interactivité, autonomie des utilisateurs, nouvelles possibilités de restitution | Certaines fonctionnalités sont encore en préversion ; accessibilité à vérifier | Pertinence métier, ergonomie et accessibilité |
+| Pandas 3.0 | Comportement plus prévisible des traitements | Risque d'incompatibilité avec les anciens scripts | Fiabilité, reproductibilité et maintenabilité |
+| Process Mining orienté objets | Analyse des interactions entre plusieurs entités métier | Complexité des données événementielles et nécessité de disposer de données fiables | Pertinence métier, qualité des données et confidentialité |
+
+#### Comparaison des solutions d'IA agentique
+
+| Critère | Microsoft Fabric Data Agents | Snowflake Cortex Agents |
 |---|---|---|
-| DuckDB | Analyse de données avec SQL et traitement local sans infrastructure complexe | [Documentation officielle](https://duckdb.org/docs/) |
-| Polars | Optimisation des traitements sur des volumes de données importants | [Documentation officielle](https://docs.pola.rs/) |
-| Microsoft Fabric | Intégration, traitement, analyse et restitution des données dans un environnement unifié | [Microsoft Learn](https://learn.microsoft.com/fr-fr/fabric/) |
-| Détection statistique des anomalies | Identification des valeurs atypiques et amélioration des contrôles qualité | [NIST](https://www.itl.nist.gov/div898/handbook/) |
+| Environnement | Microsoft Fabric, Power BI | Snowflake |
+| Analyse des données | Requêtes de lecture SQL, DAX et KQL | Requêtes SQL et recherche documentaire |
+| Intérêt professionnel | Analyse conversationnelle et aide à la décision | Analyse combinée de données structurées et non structurées |
+| Points de vigilance | Exactitude des réponses, configuration des modèles, restrictions d'accès | Exactitude des réponses, gouvernance, droits d'accès et configuration des outils |
 
-Ces pistes feront l'objet d'une évaluation en fonction des besoins métiers, des gains attendus, des coûts, de la sécurité des données et de leur impact environnemental.
+Les deux solutions permettent d'interroger des données en langage naturel, avec des possibilités d'analyse en plusieurs étapes. Elles s'inscrivent dans des environnements technologiques différents et nécessitent une configuration adaptée au contexte métier.
 
-À ce stade, elles constituent des axes d'exploration et n'ont pas fait l'objet de nouvelles expérimentations.
+**Sources :**
+
+- [Microsoft Learn – Agents de données Fabric](https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent)
+- [Snowflake – Documentation Cortex Agents](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents)
+
+#### Impact potentiel de l'IA agentique sur les métiers de la Data
+
+L'émergence des agents IA pourrait faire évoluer les missions du Data Analyst et du Business Analyst :
+
+- Automatisation de certaines recherches et analyses.
+- Démocratisation de l'accès aux données pour les utilisateurs non techniques.
+- Développement des compétences en configuration et évaluation des agents IA.
+- Renforcement du rôle de l'analyste dans la définition des règles métier, la fiabilité des données et la validation des résultats.
+- Importance accrue de la gouvernance, de la sécurité et de la confidentialité.
+
+#### Comparaison des méthodes d'analyse des processus
+
+| Critère | Process Mining classique | Process Mining orienté objets |
+|---|---|---|
+| Périmètre d'analyse | Un type de dossier ou de cas | Plusieurs entités métier liées entre elles |
+| Complexité | Plus simple à appréhender | Modélisation plus complexe |
+| Utilisation | Analyse d'un processus délimité | Analyse des interactions entre différents objets métier |
+| Intérêt professionnel | Diagnostic des dysfonctionnements | Compréhension des interdépendances métier |
+
+Les deux approches sont complémentaires. Le choix dépend de la complexité du processus étudié et des données disponibles.
+
+#### Justification des choix
+
+Les évolutions retenues présentent un intérêt particulier pour mon projet professionnel :
+
+- **Agents IA :** comprendre les nouvelles modalités d'exploitation des données et les évolutions possibles des métiers de la Data.
+- **Power BI :** actualiser mes compétences en visualisation et en aide à la décision.
+- **Pandas :** maintenir mes compétences en traitement et en fiabilisation des données.
+- **Process Mining :** renforcer la complémentarité entre mon expérience métier, mes compétences en management et mes compétences Data.
+
+Une vigilance particulière doit être portée à la protection des données, à l'usage responsable de l'IA, à l'accessibilité des solutions et à la sobriété numérique.
+
+Les sources retenues sont principalement des publications officielles des éditeurs et des documentations techniques. Elles permettent de vérifier les annonces et les fonctionnalités décrites, mais ne constituent pas une évaluation indépendante de leurs performances. Les fonctionnalités en préversion sont à distinguer de celles disponibles en version générale.
+
+### 7.3. Identification des besoins d'actualisation des compétences
+
+| Compétences acquises ou mobilisées | Évolution identifiée | Besoin d'actualisation des compétences | Action envisagée |
+|---|---|---|---|
+| SQL, DAX, modélisation et analyse des besoins métier | Agents IA appliqués à la Data | Approfondir l'analyse conversationnelle, la contextualisation métier et l'évaluation des réponses | Consulter les documentations et tutoriels sur les agents IA |
+| Qualité des données et conformité bancaire | Gouvernance des agents IA | Comprendre les principes de contrôle, de confidentialité et de validation humaine | Approfondir les bonnes pratiques d'usage responsable de l'IA |
+| Power BI et visualisation des données | Nouvelles fonctionnalités de reporting | Approfondir les fonctionnalités récentes | Consulter les démonstrations et envisager des tests |
+| Python et Pandas | Évolutions de Pandas 3.0 | Comprendre les changements et leurs impacts | Étudier le guide de migration et vérifier la compatibilité des scripts |
+| Analyse métier et gestion de projet | Process Mining orienté objets | Développer de nouvelles méthodes d'analyse des processus | Consulter des tutoriels et étudier des cas pratiques |
+
+#### Apports de la veille technologique
+
+Les résultats de cette veille permettent :
+
+- D'actualiser mes connaissances techniques et méthodologiques.
+- D'identifier les innovations susceptibles de faire évoluer les métiers de la Data et mes pratiques professionnelles.
+- De découvrir de nouvelles technologies et méthodes d'analyse.
+- De cibler mes futurs besoins de formation.
+- D'inscrire le développement de mes compétences professionnelles dans une démarche d'amélioration continue.
+
+Ces résultats reposent sur une analyse documentaire des sources consultées. Les expérimentations et formations envisagées constituent des perspectives d'approfondissement et n'ont pas encore été réalisées dans ce cadre.
 
 ## 8. Exploitation des résultats et justification des choix
 ### 8.1. Positionnement professionnel
