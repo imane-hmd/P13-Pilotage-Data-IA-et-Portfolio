@@ -270,6 +270,7 @@ et les gains de temps en conditions réelles restent
 |---|---|---|
 | Documentation de la démarche | Cadrage, cahier des charges, veille, expérimentations, tests, mini-plan de formation et annexes | [Consulter le PDF](./Livrables/Hamidouche_Imane_2_documentation_122026.pdf) |
 | Notebook Python amélioré | Contrôles qualité, analyses, améliorations et résultats | [Consulter le notebook](./Livrables/Hamidouche_Imane_1_projet%20ameliore_122026.ipynb) |
+| Synthèse opérationnelle de la démarche | Synthèse des besoins métier, de la veille, du pilotage, des expérimentations, des résultats et des recommandations | [Consulter la synthèse (PDF)](./Livrables/Hamidouche_Imane_synthese_documentation_122026.pdf) |
 
 ### Livrables complémentaires
 
